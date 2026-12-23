@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Escudo Pix | Tiago Cardoso Ferreira</title>
+  <meta name="description" content="Estudo de caso do Escudo Pix, simulador em Flutter que treina pessoas idosas a reconhecer golpes por mensagem.">
+  <meta name="theme-color" content="#0b1430">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="nav">
+    <div class="container">
+      <a class="marca" href="../index.html"><span class="marca-sigla" aria-hidden="true">TC</span> Tiago Cardoso</a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav aria-label="Principal">
+        <ul id="menu">
+          <li><a class="link" href="../index.html#projetos">Projetos</a></li>
+          <li><a class="link" href="../index.html#publicacoes">Publicações</a></li>
+          <li><a class="link" href="../index.html#sobre">Sobre</a></li>
+          <li><a class="link" href="../index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <div class="caso-topo">
+      <div class="container">
+        <a class="voltar" href="../index.html#projetos">← Voltar aos projetos</a>
+        <span class="rotulo">Estudo de caso • App móvel</span>
+        <h1>Escudo Pix</h1>
+        <p class="apoio">Um simulador para Android que deixa pessoas idosas treinarem, sem risco, a reconhecer golpes por mensagem.</p>
+        <div class="acoes"><a class="botao botao-principal" href="https://github.com/Tiago070/escudo-pix">Ver no GitHub</a></div>
+        <dl class="fatos"><div><dt>Papel</dt><dd>Desenvolvimento do app, do banco às telas</dd></div><div><dt>Quando</dt><dd>2º semestre de 2026</dd></div><div><dt>Contexto</dt><dd>Disciplina de Dispositivos Móveis, IF Goiano</dd></div><div><dt>Ferramentas</dt><dd>Flutter, Dart, SQLite</dd></div></dl>
+      </div>
+    </div>
+    <div class="container caso-corpo">
+      <nav aria-label="Seções do estudo de caso"><ul class="indice"><li><a href="#problema">O problema</a></li><li><a href="#decisoes">Decisões</a></li><li><a href="#entrega">O que foi entregue</a></li><li><a href="#resultado">Resultado</a></li><li><a href="#aprendi">O que aprendi</a></li></ul></nav>
+      <article><section id="problema"><h2>O problema</h2><p>Golpes por mensagem com Pix atingem muito as pessoas idosas. O conselho comum é “desconfie”, mas não existe um lugar seguro para praticar, errar e entender o porquê.</p></section><section id="decisoes"><h2>Decisões</h2><ul class="decisoes"><li><b>Treino em vez de cartilha</b>O app simula conversas reais. A pessoa decide o que fazer e recebe uma explicação logo depois.</li><li><b>Golpes e mensagens legítimas</b>Dos seis cenários, quatro são golpes e dois são legítimos. Assim o treino ensina a desconfiar com critério, não de tudo.</li><li><b>Funcionar sem internet</b>Os dados ficam em SQLite no próprio aparelho. Nada sai do celular, o que também evita dúvidas de privacidade.</li><li><b>Acessibilidade desde o protótipo</b>Letra grande e ajustável, alto contraste, linguagem simples e lembretes, definidos já no protótipo de telas.</li><li><b>Requisitos antes do código</b>O projeto começou com problema, escopo, EAP, regras de negócio e riscos documentados, e só depois foi para o código.</li></ul></section><section id="entrega"><h2>O que foi entregue</h2><p>Um app completo, com telas de perfil, cenários, conversa, feedback, resumo, histórico, consulta rápida, lembretes, ajuda e ajustes de aparência. O resultado de cada treino segue uma regra de negócio testada de forma isolada, e há testes automatizados de dados, regra e fluxo completo.</p><p>Fiz o desenvolvimento do app. Felipe Ramos Silva Reis ficou com o banco de dados e Luanna Fernandes da Silva com o protótipo de telas, sob orientação do professor Paulo César Melo.</p></section><section id="resultado"><h2>Resultado</h2><ul><li>App pronto, funcional e apresentado na disciplina.</li><li>Seis cenários de treino e testes automatizados.</li></ul><p class="aviso"><strong>O que ainda falta:</strong> o teste com pessoas idosas não coube no prazo da disciplina. É o próximo passo para saber se o app realmente ensina quem ele quer proteger.</p></section><section id="aprendi"><h2>O que aprendi</h2><p>Documentar requisitos e riscos antes de programar economizou retrabalho. E registrar o que não foi validado é tão importante quanto mostrar o que foi entregue.</p></section></article>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <span>© 2027 Tiago Cardoso Ferreira</span>
+      <a href="../index.html">Voltar para o início</a>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
